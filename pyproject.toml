@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batteryforgekit"
+version = "0.1.0"
+description = "Zero-dependency battery calculation toolkit: mAh/Wh conversion, series/parallel packs, C-rate, runtime, charge time, self-discharge and SOH"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["battery", "mah", "wh", "c-rate", "soh", "calculator"]
+
+[project.scripts]
+batteryforgekit = "batteryforgekit:main"
+
+[tool.setuptools]
+py-modules = ["batteryforgekit"]
